@@ -7,8 +7,6 @@ Como ejemplo podemos emplear el monitor serie de Arduino IDE.
 Un crack todo explicado super clarito.
 http://www.martyncurrey.com/hm-10-bluetooth-4ble-modules/
 
-
-
 >   AT
 OK
 > AT+HELP
@@ -53,5 +51,34 @@ OK
 * Copyright@2013 www.bolutek.com. All rights reserved.		   *
 *******************************************************************
 
-## HM10 Services
+> AT+ROLE1 // set up as Master
+
+> AT+INQ // look for nearby Slave
+
+> AT+CONN1 // connect to SLAVE 1.
+
+## Services  & Characteristics
 El HM10 dispone de un conjunto de caracteristicas predefinidas y una modificable.
+
+Si abrimos el custom service y pulsamos sobre w, podemos enviar cosas al arduino.
+
+
+## Led de estado
+ There is no need to upload the code to test the AT commands. It just should work if you realize the basic connections and open the serial monitor with 9600 bauds and NL & CR. Of course, send "AT" without quotes.
+
+
+For the LED status, blinking is normal (no sleep):
+
+- The LED is blinking then your module is waiting for connection.
+
+- The LED is ON then the module is connected.
+
+- The LED is OFF then the module is sleep.
+
+
+By default, the module don't enter into sleep mode until you send "AT+SLEEP" (There won't be your problem).
+
+Sleep mode just make sense if you are a Slave module and you are connected with a master and want to save power, then you put to sleep the module and wake it up when you need to transmit some data.
+
+
+When I said "short low level pulse" i mean a basically button operation (pull-up resistor): you have a HIGH level in the pin (button not pressed), turn it to LOW level (button pressed) and then go back to a high level (button released). You can also simulate this with a microcontroller pin: 
