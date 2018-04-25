@@ -7,6 +7,9 @@ Como ejemplo podemos emplear el monitor serie de Arduino IDE.
 Un crack todo explicado super clarito.
 http://www.martyncurrey.com/hm-10-bluetooth-4ble-modules/
 
+Un tal Jose explica algo sobre como conectar.
+https://forum.banggood.com/forum-topic-57695.html
+
 >   AT
 OK
 > AT+HELP
