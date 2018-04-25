@@ -1,0 +1,57 @@
+Para conectarnos a nuestro modulo HM-10 vamos a emplear un FTDI USB-TTL de forma que podamos lanzar una consola serie y probar los comandos. 
+
+En este caso, nuestro HM-10 (chino) funciona a 5v, y para comunicarse debemos configurar la conexion con nueva linea y retorno de carro, 9800 8N1 y NL & CR activados.
+
+Como ejemplo podemos emplear el monitor serie de Arduino IDE.
+
+Un crack todo explicado super clarito.
+http://www.martyncurrey.com/hm-10-bluetooth-4ble-modules/
+
+
+
+>   AT
+OK
+> AT+HELP
+********************************************************************
+* Command             Description			           *
+* ---------------------------------------------------------------- *
+* AT                  Check if the command terminal work normally  *
+* AT+RESET            Software reboot				   *
+* AT+VERSION          Get firmware, bluetooth, HCI and LMP version *
+* AT+HELP             List all the commands		           *
+* AT+NAME             Get/Set local device name                    *
+* AT+PIN              Get/Set pin code for pairing                 *
+* AT+PASS             Get/Set pin code for pairing                 *
+* AT+BAUD             Get/Set baud rate		                   *
+* AT+LADDR            Get local bluetooth address		   *
+* AT+ADDR             Get local bluetooth address		   *
+* AT+DEFAULT          Restore factory default			   *
+* AT+RENEW            Restore factory default			   *
+* AT+STATE            Get current state				   *
+* AT+PWRM             Get/Set power on mode(low power) 		   *
+* AT+POWE             Get/Set RF transmit power 		   *
+* AT+SLEEP            Sleep mode 		                   *
+* AT+ROLE             Get/Set current role.	                   *
+* AT+PARI             Get/Set UART parity bit.                     *
+* AT+STOP             Get/Set UART stop bit.                       *
+* AT+START            System start working.			   *
+* AT+IMME             System wait for command when power on.	   *
+* AT+IBEA             Switch iBeacon mode.	                   *
+* AT+IBE0             Set iBeacon UUID 0.            	           *
+* AT+IBE1             Set iBeacon UUID 1.            	           *
+* AT+IBE2             Set iBeacon UUID 2.            	           *
+* AT+IBE3             Set iBeacon UUID 3.            	           *
+* AT+MARJ             Set iBeacon MARJ .            	           *
+* AT+MINO             Set iBeacon MINO .            	           *
+* AT+MEA              Set iBeacon MEA .            	           *
+* AT+NOTI             Notify connection event .                    *
+* AT+UUID             Get/Set system SERVER_UUID .            	   *
+* AT+CHAR             Get/Set system CHAR_UUID .            	   *
+* -----------------------------------------------------------------*
+* Note: (M) = The command support slave mode only. 		   *
+* For more information, please visit http://www.bolutek.com        *
+* Copyright@2013 www.bolutek.com. All rights reserved.		   *
+*******************************************************************
+
+## HM10 Services
+El HM10 dispone de un conjunto de caracteristicas predefinidas y una modificable.
